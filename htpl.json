@@ -1,0 +1,6 @@
+{
+  "description": "Hash and token helpers over sha256/md5 and seeded random.",
+  "main": "gadget.htpl",
+  "name": "crypto",
+  "version": "0.1.0"
+}
