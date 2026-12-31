@@ -27,7 +27,7 @@ htpl pm install crypto@0.1.1
 ## Notes from the source
 
 crypto 0.1.1 - convenience wrappers over the sha256 / md5 /
-      hmac_sha256 / random builtins (SPEC §17.2, §17.3).
+      hmac_sha256 and random builtins.
       Public API:
         sha256_hex(s) -> string
           Hex SHA-256 digest of s.
